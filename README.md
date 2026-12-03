@@ -1,6 +1,6 @@
 # Thakur Biryani Co. – Website
 
-One-page, mobile-first website (the "Spinning plate" design). It's plain HTML + CSS with no build step and no JavaScript, so GitHub Pages can host it for free.
+One-page, mobile-first website (the "Spinning plate" design). It is plain HTML + CSS with a small inline script (scroll story) and no build step, so GitHub Pages can host it for free.
 
 ## Folder
 
@@ -25,15 +25,15 @@ thakur-biryani-website/
 
 ## Before going live: edit these in index.html
 
-- `[PRICE]`: Kesariya Nawabi Phirni price (search for `[PRICE]`).
+- Phirni price is set (₹69).
 - After you know the live URL, change `og:image` to the full address, e.g.
   `https://<user>.github.io/thakur-biryani/assets/chicken-dum-biryani.jpg`.
   This makes the photo show when the link is shared on WhatsApp.
 
 ## Contact links already wired
 
-- WhatsApp order button: `https://wa.me/message/MDU4TCENKRQUK1`
-- Call button: `tel:+918090181797`
+- WhatsApp order button: `https://wa.me/919219612026`
+- Call button: `tel:+919219612026`
 
 ## Optional: your own domain
 
